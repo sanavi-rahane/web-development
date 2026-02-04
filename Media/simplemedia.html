@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: aquamarine;
+        }
+        .header{
+            background-color: rgb(8, 91, 91);
+            color: #fff;
+        }
+        @media (max-width:480px){
+            .header{
+                background-color: blueviolet;
+            }
+            body{
+                background-color: rgb(255, 0, 179);
+            }
+        }
+        @media (min-width:768px) and (max-width:1024px){
+            .header{
+                background-color: rgb(211, 226, 43);
+            }
+            body{
+                background-color: rgb(81, 255, 0);
+            }
+        }
+            
+        
+    </style>
+</head>
+<body>
+    <div class="header">
+        Welcome to sumago
+    </div>
+    
+</body>
+</html>

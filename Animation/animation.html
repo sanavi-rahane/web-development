@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        div{
+            height: 200px;
+            width: 300px;
+            background-color: rgb(0, 255, 238);
+            margin-top: 10px;
+            animation-name: ani;
+            animation-duration: 2s;
+            position: relative;
+            background-size: cover;
+
+        }
+        @keyframes ani{
+            from{background-image: url('img1.jpeg'); left: 20px;}
+                to{background-image: url('img2.jpeg') ; left: 600px;} 
+        }
+        .three{
+            animation-fill-mode: backwards;
+            animation-timing-function: ease;
+        }
+        .two{
+            animation-fill-mode: forwards;
+            animation-timing-function: ease-in;
+        }
+        .one{
+            animation-fill-mode: both;
+            animation-timing-function: linear;
+        }
+    </style>
+</head>
+<body>
+    <div class="one">both</div>
+    <div class="two">forward</div>
+    keyframes value accept fiest
+    <div class="three">backword</div>
+</body>
+</html>

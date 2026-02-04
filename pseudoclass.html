@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Class</title>
+    <style>
+        /* simple achor sudo */
+        /* a:link{
+            color: blue;
+        }
+        a:hover{
+    color: orange;
+        }
+        a:visited{
+        color: red;
+        }
+        a:active{
+    color: yellow;
+        }
+
+        /* First child class */
+        
+        /* div:first-child{
+            color:turquoise;
+        }
+        h3{
+            display: none;
+            background-color: yellow;
+            padding: 20px;
+        }  */
+        .tool{
+            position: relative;
+            display: inline-block;
+            border-bottom: 1px black;
+
+        }
+        .tool .top{
+            visibility: hidden;
+            width: 120px;
+            background-color: black;
+            color: white;
+            text-align: center ;
+            padding: 5px 0;
+            border-radius: 6px;
+            position: absolute;
+            z-index: 1;
+
+        }
+        .tool:hover .tip{
+            visibility: visible;
+        }
+    </style>
+</head>
+<body>
+    <!-- <a href="https://teespring.com/">Click here</a> -->
+
+
+    <div>
+        <p>hello</p>
+        <p>paragraph</p>
+    </div>
+
+    <div class="tool">
+             hover on me        
+            <div class="top">
+                sanavi
+            </div>
+        
+    </div>
+
+
+    
+</body>
+</html>

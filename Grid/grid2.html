@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .grid{
+            background-color: rgb(20, 123, 123);
+            grid-template-areas: 
+            'one one one one one one'
+            'two two three three three four'
+            'two five five five five five';
+            gap: 10px;
+            padding: 15px;
+        }
+        .grid div{
+            background-color: aquamarine;
+            text-align: center;
+            padding: 10px;
+            
+        }
+        .one{grid-area: one}
+        .two{grid-area: two}
+        .three{grid-area: three}
+        .four{grid-area: four}
+        .five{grid-area: five}
+    </style>
+</head>
+<body>
+    <div class="grid">
+        <div class="one">
+            one
+        </div>
+        <div class="two">
+            two
+        </div>
+        <div class="three">
+            three
+        </div>
+        <div class="four">
+            four
+        </div>
+        <div class="five">
+            five
+        </div>
+    </div>
+</body>
+</html>

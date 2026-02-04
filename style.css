@@ -1,0 +1,23 @@
+table{
+    border-radius: 10px;
+    border-width: 10px;
+    box-shadow: inset;
+    border-color: blueviolet;
+}
+*{
+    font-family: 'Times New Roman', Times, serif;
+    background-image: url(img2.jpeg);
+    text-transform: capitalize;
+}
+th{
+    color: black;
+    background-color: rgb(32, 16, 178);
+}
+td,tr{
+    color: rgb(108, 108, 5);
+    background-color: lawngreen;
+}
+
+
+
+

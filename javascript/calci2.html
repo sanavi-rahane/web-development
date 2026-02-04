@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <script>
+        function add(){
+            var a =document.getElementById("one").value
+            var b=document.getElementById("two").value
+            var res=document.getElementById("result");
+            var c=parseInt(a) + parseInt(b);
+         res.value = c;
+        }
+        function sub(){
+            var a =document.getElementById("one").value
+            var b=document.getElementById("two").value
+            var res=document.getElementById("result");
+            var c=parseInt(a) - parseInt(b);
+         res.value = c;
+        }
+        function mul(){
+            var a =document.getElementById("one").value
+            var b=document.getElementById("two").value
+            var res=document.getElementById("result");
+            var c=parseInt(a) * parseInt(b);
+         res.value = c;
+        }
+        function div(){
+            var a =document.getElementById("one").value
+            var b=document.getElementById("two").value
+            var res=document.getElementById("result");
+            var c=parseInt(a) / parseInt(b);
+         res.value = c;
+        }
+
+        function click(){
+           
+            var h=document.getElementById("choice").value;
+
+            switch(h){//new Date().getDay()){
+                case 1 : 
+                             add();
+                             break;
+
+                        
+                case 2 : sub();
+                             break;
+                case mul : mul();
+                             break;
+                case div : div();
+                             break;
+                default : document.write("error");
+            }
+        }
+    </script>
+</head>
+<body>
+    <label for="">Enter first number</label>
+    <input type="text" id="one">
+    <br><br>
+    <label for="">Enter second number</label>
+    <input type="text" id="two">
+    <br><br>
+    <label for="">Enter your choice</label>
+    <input type="text" id="choice">
+<br><br>
+<label for="">Result</label>
+    <input type="text" id="result">
+    <br><br>
+    <button  onclick="click()">Click</button>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition</title>
+    <style>
+        div{
+            height: 100px;
+            width: 100px;
+            background-color: rgb(217, 55, 82);
+            transition: width 2s;
+            /* transition-delay: 2s; */
+            margin-top: 5px;
+        }
+        div:hover{
+            width: 300px;
+
+        }
+        #ease{transition-timing-function: ease}
+        #ease-in{transition-timing-function: ease-in}
+        #ease-in-out{transition-timing-function: ease-in-out}
+        #ease-out{transition-timing-function: ease-out}
+        #linear{transition-timing-function: linear}
+
+
+        
+    </style>
+</head>
+<body>
+    <div id="ease">Ease</div>
+    <div id="ease-in">Ease-in</div>
+    <div id="ease-in-out">Ease-in-out</div>
+    <div id="ease-out">Ease-out</div>
+    <div id="linear">linear</div>
+
+
+    <div class="delay">
+
+    </div>
+</body>
+</html>

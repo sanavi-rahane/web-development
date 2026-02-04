@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label for="">Enter First number</label>
+    <input type="number" name="Enter first number" id="one"  >
+    <br>
+    <label for="">Enter second number</label>
+    <input type="number" name="Enter Second number" id="two">
+<br>
+    <input type="number" id="result">
+    <button onclick="add()"> submit</button>
+
+    <script>
+        function add(){
+            var a =document.getElementById("one").value
+            var b=document.getElementById("two").value
+            var res=document.getElementById("result");
+            var c=parseInt(a) + parseInt(b);
+         res.value = c;
+        }
+    </script>
+</body>
+</html>

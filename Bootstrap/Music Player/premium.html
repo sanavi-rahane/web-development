@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js" integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+" crossorigin="anonymous"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .navbar-brand h1{
+          color: black;
+        }
+       h1, h2,h3,h4,h5,p,span{
+            color: #fff;
+        }
+        body{
+            background-color: #121212;
+            /* background: linear-gradient(white,#121212); */
+        }
+       .dipak{
+        /* background: linear-gradient(0deg, rgba(14,12,10,1) 0%, rgba(14,12,10,1) 49%, rgba(85,88,86,1) 100%, rgba(237,243,243,1) 100%); */
+       
+       background-image: url('images/girl-anime-guitar-musician-wallpaper.jpg'); 
+       background-size: cover;
+       height: 400px;
+       
+       padding: 40px;
+        
+       } 
+       
+       td span{
+        border-bottom: dashed;
+       }
+      .col-md-6 li{
+        list-style: none;
+       }
+       .card
+       {
+        margin: 15px;
+       }
+       .card{
+    padding: 10px; 
+    background-color:#242424; 
+    color: #fff;
+    margin: 5px;
+}  
+h6{
+    color: darkgrey;
+}
+.accordion-item{
+    background-color: #242424;
+    color: #fff;
+   
+}
+.accordion-button:hover{
+    background-color: #7f7575;
+}
+
+  .tick{
+    background-color: #fff;
+     border-radius: 100px; height: 30px; width: 30px; display: flex; justify-content: center; align-items: center ; font-size: 20px; 
+    color: rgb(46, 46, 46);
+  } 
+  .col-md-6 li{
+    list-style: circle;
+  }     
+    </style>
+</head>
+<body>
+    <!-- navigation start -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary " >
+        <div class="container-fluid">
+          <a class="navbar-brand" href="index.html"><img src="images/logo.jpg" alt=""><h1>Relif</h1></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                  <a class="nav-link" aria-current="page" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                  <a class="nav-link " href="Search.html">Search</a>
+              </li>
+               
+              <li class="nav-item">
+                  <a class="nav-link active" href="Premium.html">Premium</a>
+              </li>
+              <li class="nav-item">
+                  <a class="nav-link" href="Support.html">Support</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="About-us.html">About-us</a>
+            </li>
+              <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Yours
+                  </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">Library</a></li>
+                    <li><a class="dropdown-item" href="#">Liked Song</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#">Download</a></li>
+                  </ul>
+              </li>
+               
+            </ul>
+    
+              <form >
+                  <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">Log-in</button>
+                  <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal1">
+                      Sign-up
+                    </button>
+              </form>
+          </div>
+        </div>
+</nav>
+<!-- navigation end -->
+ <!-- Log-in Modal -->
+ <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalLabel">Log in to Spotify</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <!-- <input class="form-control" type="text"  name="Username" placeholder="Enter username"> -->
+            <div class="input-group mb-3">
+              <span class="input-group-text">@</span>
+              <div class="form-floating">
+                <input type="text" class="form-control" id="floatingInputGroup1" placeholder="Username">
+                <label for="floatingInputGroup1">Username</label>
+              </div>
+            </div>
+            
+            
+            <div class="input-group mb-3">
+              <!-- <span class="input-group-text">@</span> -->
+              <div class="form-floating">
+                <input type="password" class="form-control" id="floatingInputGroup2" placeholder="Password">
+                <label for="floatingInputGroup2">Password</label>
+              </div>
+            </div>
+
+            
+            
+
+
+
+
+
+
+
+
+        </div>
+        <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="submit" class="btn btn-primary">Log in</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+<!--  Sign-up Modal -->
+<div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Sign-up</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+          <div class="input-group mb-3">
+              <!-- <span class="input-group-text">@</span> -->
+              <div class="form-floating">
+                <input type="text" class="form-control" id="floatingInputGroup2" placeholder="First name">
+                <label for="floatingInputGroup2">First Name</label>
+              </div>
+            </div>
+            <div class="input-group mb-3">
+              <!-- <span class="input-group-text">@</span> -->
+              <div class="form-floating">
+                <input type="text" class="form-control" id="floatingInputGroup2" placeholder="Last Name">
+                <label for="floatingInputGroup2">Last Name</label>
+              </div>
+            </div>
+
+            <div class="form-floating mb-3">
+              <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com">
+              <label for="floatingInput">Email address</label>
+            </div>
+            <div class="form-floating">
+              <input type="password" class="form-control" id="floatingPassword" placeholder="Password">
+              <label for="floatingPassword">Password</label>
+            </div>
+
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Save changes</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- banner start -->
+<section>
+    <div class="container-fluid dipak">
+    <div class="row">
+        <div class="col-md-5">
+
+           <h1>Listen without limits. Try 2 months of Premium for ₹119.</h1>
+           <span>Only ₹119/month after. Cancel anytime.</span>
+           <form  style="margin: 10px;">
+            
+ 
+ 
+              <a class="btn btn-primary"  href="#simple-list-item-5">Go for individual</a>
+              <a class="btn btn-primary"  href="#simple-list-item-3">View all premium plans</a>
+
+        </form>
+           <p>₹119 for 2 months, then ₹119 per month after. Offer only available if you haven't tried Premium before. Terms apply.</p> 
+        </div>
+    </div>
+</div>
+</section>
+<!-- banner end -->
+
+
+<section>
+<div class="container">
+    <div class="row">
+        <div class="col-lg-6 mt-3">
+            <center>
+                <h2>Experience the difference</h2>
+                <h3>Go Premium and enjoy full control of your listening. Cancel anytime.
+                </h3>
+                <table class="table table-dark table-hover" >
+                    <tr>
+                        <th>What you'll get from
+                            Relif's
+                            </th>
+
+                        <th>Relif's
+                            Free plan</th>
+                        <th>Premium</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <span>Ad-free music listening
+                            </span>
+                        </td>
+                        <td>-</td>
+                        <td>
+                            <div class="tick">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>
+                            <span>Download to listen offline
+
+                            </span>
+                        </td>
+                        <td>-</td>
+                        <td>
+                            <div class="tick" >
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <span>Play songs in any order
+
+                            </span>
+                        </td>
+                        <td>-</td>
+                        <td>
+                            <div class="tick">
+                                <i class="fa-solid fa-check"></i>
+                            </div>                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <span>High audio quality
+
+
+                            </span>
+                        </td>
+                        <td>-</td>
+                        <td>
+                            <div class="tick">
+                                <i class="fa-solid fa-check"></i>
+                            </div>                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <span>Listen with friends in real time
+
+                            </span>
+                        </td>
+                        <td>-</td>
+                        <td>
+                            <div class="tick">
+                                <i class="fa-solid fa-check"></i>
+                            </div>                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>
+                            <span>Organize listening queue
+
+                            </span>
+                        </td>
+                        <td>-</td>
+                        <td>
+                            <div class="tick">
+                                <i class="fa-solid fa-check"></i>
+                            </div>                        </td>
+                    </tr>
+
+                </table>
+            </center>       
+        </div>
+        <div class="col-lg-6 mt-5" style="padding: 50px;">
+            <center>
+            <h1>Affordable plans for any situation</h1>
+            <p>Choose a Premium plan and listen to ad-free music without limits on your phone, speaker, and other devices. Pay in various ways. Cancel anytime.
+            </p>
+            <div class="container mt-5">
+                <div class="row">
+                    <div class="col-md-6">
+                        <h1>All Premium plans include</h1>
+                        <i class="fa-solid fa-arrow-right" style="font-size: 40px; color: #fff;"></i>
+                    </div>
+                    <div class="col-md-6" >
+                        <ul>
+                            <li>Ad-free music listening</li>
+                            <li>Download to listen Offline</li>
+                            <li>Play songs in any order
+                            </li>
+                            <li>High audio quality
+                            </li>
+                            <li>Listen with friends in real time
+                            </li>
+
+                            <li>Organize listening queue</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            </center>
+        </div>
+    </div>
+</div>
+</section>
+
+<section>
+<div class="container mt-5">
+    <div class="row">
+        
+        <div class="col-md-4">
+            <div class="card" style="width: 18rem;">
+                <div class="card-body">
+                 <h6 class="card-subtitle mb-2 text-body-Info">Premium</h6>
+                  <h4 class="card-title " style="color:rgb(206, 58, 83);">Mini</h4>
+                  <h6 class="card-subtitle mb-2 text-body-primary">₹7 for 1 day</h6>
+                  <hr>
+                  <ul>
+                    <li>
+                        1 mobile-only Premium account</li>
+                    <li>Offline listening of up to 30 songs on 1 device</li>
+                    <li>One-time payment</li>
+                    <li>
+                        Basic audio quality</li>
+                  </ul>
+                  <center>
+                  <button class="btn btn-primary"> Get Premium Mini</button>
+                  </center>
+                  <center>
+                  
+                  <a href="#">Terms apply.</a>
+
+                  </center>
+                </div>
+              </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card" style="width: 18rem;">
+                <div class="card-body">
+                 <h6 class="card-subtitle mb-2 ">Premium</h6>
+                  <h4 class="card-title " style="color: rgb(228, 96, 118);">Individual</h4>
+                  <h6 class="card-subtitle mb-2 ">₹119 for 2 months</h6>
+                  <hr>
+                  <ul>
+                    <li>1 Premium account</li>
+                    <li>Cancel anytime</li>
+                    <li>Subscribe or one-time payment</li>
+                    
+                  </ul>
+                  <center>
+                  <button class="btn btn-primary"> Get Premium Individual</button>
+                  <!-- </center> -->
+                  <!-- <center> -->
+                  <p style="font-size: 12px;" class="mt-2">₹119 for 2 months, then ₹119 per month after. Offer only available if you haven't tried Premium before.</p>
+                  <a href="#">Terms apply.</a>
+
+                  </center>
+                </div>
+              </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card" style="width: 18rem;">
+                <div class="card-body">
+                 <h6 class="card-subtitle mb-2 ">Premium</h6>
+                  <h4 class="card-title " style="color: rgb(228, 96, 118);">Student</h4>
+                  <h6 class="card-subtitle mb-2 ">₹59 for 2 months</h6>
+                  <hr>
+                  <ul>
+                    <li>1 verified Premium account</li>
+                    <li>Discount for eligible students</li>
+                    <li>Cancel anytime</li>
+                    
+                  </ul>
+                  <center>
+                  <button class="btn btn-primary"> Get Premium Student</button>
+                  <!-- </center> -->
+                  <!-- <center> -->
+                  <p style="font-size: 12px;" class="mt-2">₹59 for 2 months, then ₹59 per month after. Offer available only to students at an accredited higher education institution and if you haven't tried Premium before. </p>
+                  <a href="#">Terms apply.</a>
+
+                  </center>
+                </div>
+              </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card" style="width: 18rem;">
+                <div class="card-body">
+                 <h6 class="card-subtitle mb-2 ">Premium</h6>
+                  <h4 class="card-title "style="color: rgb(228, 96, 118);">Duo</h4>
+                  <h6 class="card-subtitle mb-2 ">₹149 for 2 months</h6>
+                  <hr>
+                  <ul>
+                    <li>2 Premium account</li>
+                    <li>Subscribe or one-time payment</li>
+                    <li>Cancel anytime</li>
+                    
+                  </ul>
+                  <center>
+                  <button class="btn btn-primary"> Get Premium Duo</button>
+                  <!-- </center> -->
+                  <!-- <center> -->
+                  <p style="font-size: 12px;" class="mt-2">₹149 for 2 months, then ₹149 per month after. Offer only available if you haven't tried Premium before. For couples who reside at the same address. </p>
+                  <a href="#">Terms apply.</a>
+
+                  </center>
+                </div>
+              </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card" style="width: 18rem;">
+                <div class="card-body">
+                 <h6 class="card-subtitle mb-2 ">Premium</h6>
+                  <h4 class="card-title "style="color: rgb(228, 96, 118);">Family</h4>
+                  <h6 class="card-subtitle mb-2 ">₹179 for 2 months</h6>
+                  <hr>
+                  <ul>
+                    <li>Up to 6 Premium account</li>
+                    <li>Block explicit music</li>
+                    <li>Subscribe or one-time payment</li>
+                    <li>Cancel anytime</li>
+                    
+                  </ul>
+                  <center>
+                  <button class="btn btn-primary"> Get Premium Family</button>
+                  <!-- </center> -->
+                  <!-- <center> -->
+                    
+                  <p style="font-size: 12px;" class="mt-2">₹179 for 2 months, then ₹179 per month after. Offer only available if you haven't tried Premium before. For up to 6 family members residing at the same address.  </p><a href="#">Terms apply.</a>
+
+                  </center>
+                </div>
+              </div>
+        </div>
+        
+    </div>
+</section>
+
+
+<section>
+    <div class="container mt-5">
+        <div class="accordion" id="accordionExample">
+            <div class="accordion-item">
+              <h2 class="accordion-header"> 
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                    How does the Spotify Premium trial work?
+                </button>
+              </h2>
+              <div id="collapseOne" class="accordion-collapse collapse show " data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  <strong>If you've never had Premium before, you may be eligible for a free (or reduced rate) trial.<br><br>
+
+                    For trials, you'll still need to enter a valid payment method to sign up. We'll use this to confirm your country or region and take payments if you want to keep Premium after the offer ends.<br><br>
+                    
+                    We'll send you a reminder 7 days before your trial ends. Country restrictions and Terms apply.</strong>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                    How do I cancel my Premium plan?
+                </button>
+              </h2>
+              <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  <strong>You can easily cancel your Premium plan any time online on your account page. Your Premium stays until your next billing date, then your account switches over to our free plan.<br><br>
+                    You'll keep all your playlists, saved music, and be able to listen with ads when your account is free.</strong>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                    How does the Premium Duo plan work?
+                </button>
+              </h2>
+              <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <strong>Premium Duo is a plan for a couple who lives together. Compared with having two full-price Premium Individual accounts, it's also cheaper. We'll ask for your address to ensure you live at the same address. You can invite a member to the plan right after the purchase. Each member has their own separate Premium account and can listen at the same time with their own account. All saved music and playlists are their own. The other account holder cannot see what you are listening to.
+                    <br><br><a href="#">Read more</a> info about Premium Duo.</strong>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour" >
+                    How does the Premium Family plan work?
+                  </button>
+                </h2>
+                <div id="collapseFour" class="accordion-collapse collapse " data-bs-parent="#accordionExample">
+                  <div class="accordion-body">
+                    <strong>Premium Family is a plan for up to 6 family members who live together. Compared with everyone having their own full-price Premium Individual account, it's also cheaper. 
+                        We will ask for your address to ensure you live at the same address. You can invite members to the plan right after the purchase. Each member has their own separate Premium account and can
+                         listen at the same time with their own account. All saved music and playlists are their own. Other account holders cannot see what you are listening to.
+                        <br><br><a href="#">Read more</a>info about Premium Family.</strong>
+                 
+                </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                    How does the Premium Student Plan work?
+                  </button>
+                </h2>
+                <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                  <div class="accordion-body">
+                      <strong>If you are a student enrolled at an accredited college or university, and above the age of 18, then yes. You can get Premium Student for up to 4 years.
+                      <br><br><a href="#">Read more</a> info about Premium Student.</strong>
+                  </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+                    How much is Relif Premium in India?
+                  </button>
+                </h2>
+                <div id="collapseSix" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                  <div class="accordion-body">
+                      <strong>The Spotify Premium prices in India are different depending on which Premium plan you choose: The Spotify Premium Mini plan costs ₹7 for 1 day, the Premium Individual plan costs ₹119 per month, the Premium Duo plan costs ₹149 per month, the Premium Family plan costs ₹179 per month, the Premium Student plan costs ₹59 per month. If you've never had a Premium plan before, you may be eligible for a free (or reduced rate) trial. Country restrictions and terms apply.
+                      <br><br></strong>
+                  </div>
+                </div>
+            </div>
+          </div>
+    </div>
+</section>
+
+ 
+<!-- footer start -->
+<div class="container-fluid mt-5 foot">
+    <div class="row footer mt-5">
+      <div class="col-md-3">
+        <ul>
+                                  
+          <p>Company</p>
+          <a>About</a>
+          <a>Jobs</a>
+          <a>For the Recorde</a>
+
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <ul>
+          <p>Communities</p>
+          <a>For Artists</a>
+          <a>Developers</a>
+          <a>Advertising</a>
+          <a>Investors</a>
+          <a>Vendors</a>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <ul>
+          <p>Useful links</p>
+          <a>Support</a>
+          <a>Free Mobile App</a>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <div class="social">
+          <div class="plus">
+              <i class="fa-brands fa-facebook"></i>
+            
+          </div>
+          <div class="plus">
+              <i class="fa-brands fa-instagram"></i>
+
+          </div>
+
+        <div class="plus">
+                  <i class="fa-brands fa-twitter"></i>
+
+          </div>
+
+
+          
+      </div>
+      </div>
+    </div>
+    
+  </div> 
+<!-- footer end -->
+
+
+
+
+
+
+
+
+    </body>
+
+</html>

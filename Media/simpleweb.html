@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+  box-sizing: border-box;
+}
+
+.row::after {
+  content: "";
+  clear: both;
+  display: block;
+}
+
+[class*="col-"] {
+  float: left;
+  padding: 15px;
+}
+.col-1 {width: 8.33%;}
+.col-2 {width: 16.66%;}
+.col-3 {width: 25%;}
+.col-4 {width: 33.33%;}
+.col-5 {width: 41.66%;}
+.col-6 {width: 50%;}
+.col-7 {width: 58.33%;}
+.col-8 {width: 66.66%;}
+.col-9 {width: 75%;}
+.col-10 {width: 83.33%;}
+.col-11 {width: 91.66%;}
+.col-12 {width: 100%;}
+
+@media only screen and (max-width: 768px) {
+  /* For mobile phones: */
+  [class*="col-"] {
+    width: 100%;
+  }
+}
+        body{
+            background-color: rgb(68, 231, 62);
+        }
+/* header */
+        .header{
+            background-color: rgb(0, 60, 255);
+            padding: 15px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .logo{
+            background-image: url('img1.jpeg');
+            border: 2px solid black;
+            padding: 10px;
+            width: 25%;
+            background-size: cover;
+        }
+        
+        ul{
+            display: flex;
+        }
+        li{
+            list-style: none;
+            margin-left: 15px;
+        }
+        li:hover{
+            text-decoration: underline;
+            color: #fff;
+        }
+        .ddd{
+            display: flex;
+        }
+        .log-in,.sign-in{
+            border: 1px solid black;
+            border-radius: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: white;
+            padding: 10px;
+            margin-left: 15px;
+            
+        }
+
+    </style>
+</head>
+<body>
+    
+    <div class="header">
+        <div class="logo">
+            
+        </div>
+        
+            <div class="nav col-3">
+                <ul>
+                    <li>Home</li>
+                    <li>About Us</li>
+                    <li>Service</li>
+                </ul>
+            </div>
+            <div class="ddd col-3">
+                <div class="log-in">Log-in</div>
+                <div class="line"></div>
+                <div class="sign-in">Sign-in</div>
+            </div>
+        
+    </div>
+    
+    
+    <div class="main">
+        <div class="fi-div">
+
+        </div>
+        <div class="fi-info">
+            <h1>first Div</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt nesciunt eligendi laborum sequi quasi accusantium atque ab, pariatur harum quis explicabo ut soluta. Unde obcaecati error ullam quaerat dolor amet?</p>
+        </div>
+        <div class="sec-div">
+
+        </div>
+        
+        <hr>
+        <div class="sec-info">
+            <h1>Second div</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam libero ducimus incidunt reprehenderit asperiores. Repellat ipsum quibusdam ipsa dolorem laboriosam nostrum ad culpa? Ad, fugiat quae ab excepturi itaque qui.</p>
+        </div>
+    </div>
+    <div class="footer">
+        <p>copyright @SDR</p>
+        <h2>WElcome in My Website</h2>
+    </div>
+</body>
+</html>

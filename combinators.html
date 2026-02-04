@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combinators</title>
+    <style>
+        .decent p{
+            background-color: aquamarine;
+        }
+        .child >p{
+            background-color: pink;
+        }
+        .adjecent + p{
+            background-color: blueviolet;
+        }
+        .general ~ h3{
+            background-color: brown;
+        }
+    </style>
+</head>
+<body>
+    <p>para a</p>
+    <div class="decent">
+        <P>Decendant combinator</p>
+        <p>it is the parent child repationship aply on only the internal selected child anywhere it present may be in any sub div then also it will aply</p>
+        <span>span 1</span>
+        <span><p> span para 1</p></span>
+    </div>
+<br>
+<hr>
+    <div class="child">
+        <P>child selector</p>
+            <p>it aply app the selected (P) child in a div but not aply on outside of div the difference bettween decent and child it child not aply on the sub div selected child (p)/p>
+            <span>span 1</span>
+            <span><p> span para 1</p></span>
+    </div>
+    <p>para b</p>
+<br>
+<hr>
+    <div class="adjecent">
+        <P>Adjecent selector</p>
+            <p>it aply immediade selected tag after the div end not aply internally</p>
+            <span>span 1</span>
+            <span><p> span para 1</p></span>
+    </div>
+    <p>immediate para after adjecent div</p>
+    <br>
+    <hr>
+
+    <h3>heading 1</h3>
+    <div class="general">
+        <h3>general selector</h3>
+            <h3>para 1</h3>
+            <p> it aply on all the selected tag after ending of the div not aply on the tag which is come before the div</p>
+            <span>span 1</span>
+            <span><h3> para 2</h3></span>
+    </div>
+    <h3>heading 2</h3>
+    <h3>heading 3</h3>
+    <span>span</span>
+    <span><h3>heading 4 inside span</h3></span>
+    <div class="div">
+        <h3>heading 5 inside div </h3>
+    </div>
+
+    
+</body>
+</html>

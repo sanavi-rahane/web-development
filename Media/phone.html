@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .p1{
+            background-color: aqua;
+            height: 50px;
+            padding: 20px;
+        }
+     .p2{
+            background-color: brown;
+            height: 50px;
+            display: none;
+        }
+        @media (min-width:480px) and (max-width:780px) {
+            .p1{
+                display: none;
+            }
+            .p2{
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="p1">Test</div>
+    <div class="p2"></div>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor voluptatibus commodi pariatur quam autem voluptates fuga dicta, numquam rem. Amet nam quasi repellendus earum fugiat ut odit est consequuntur? Nesciunt.</p>
+</body>
+</html>

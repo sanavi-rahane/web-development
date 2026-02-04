@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Calci</title>
+    <script>
+        function add(){
+            var a =document.getElementById("one").value
+            var b=document.getElementById("two").value
+            var res=document.getElementById("result");
+            var c=parseInt(a) + parseInt(b);
+         res.value = c;
+        }
+        function sub(){
+            var a =document.getElementById("one").value
+            var b=document.getElementById("two").value
+            var res=document.getElementById("result");
+            var c=parseInt(a) - parseInt(b);
+         res.value = c;
+        }
+        function mul(){
+            var a =document.getElementById("one").value
+            var b=document.getElementById("two").value
+            var res=document.getElementById("result");
+            var c=parseInt(a) * parseInt(b);
+         res.value = c;
+        }
+        function div(){
+            var a =document.getElementById("one").value
+            var b=document.getElementById("two").value
+            var res=document.getElementById("result");
+            var c=parseInt(a) / parseInt(b);
+         res.value = c;
+        }
+    </script>
+</head>
+<body>
+    <div >
+        
+        <label for="">Enter first number</label>
+            <input type="text" id="one">
+            <br><br>
+            <label for="">Enter second number</label>
+            <input type="text" id="two">
+            <br><br>
+            <button onclick="add()"> Addition</button>
+            <button onclick="sub()"> Substraction</button>
+            <button onclick="mul()"> Multiplication</button>
+            <button onclick="div()"> Division</button>
+            <br><br>
+            <label for="">Result</label>
+            <input type="text" id="result">
+    
+            </div>
+    
+</body>
+</html>

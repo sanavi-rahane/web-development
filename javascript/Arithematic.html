@@ -1,0 +1,38 @@
+<!-- JavaScript Switch -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="show()">click</button>
+    <p id="demo"></p>
+
+    <script>
+        function show(){
+             var a = parseInt(prompt("Enter a choice"));
+             switch(a){//new Date().getDay()){
+                case 0 : a = "Addition";
+                    var m =parseInt(prompt("Enter first number"));
+                    
+                        break;
+                case 1 : a = "Tuesday";
+                         break;
+                case 2 : a = "Wednesday";
+                         break;
+                case 3 : a = "Thursday";
+                         break;
+                case 4 : a = "Friday";
+                         break;
+                case 5 : a = "Saturday";
+                         break;
+                case 6 : a = "Sunday";
+                         break; 
+            }
+            document.getElementById("demo").innerHTML= "Today is " + a;
+        }
+    </script>
+</body>
+</html>

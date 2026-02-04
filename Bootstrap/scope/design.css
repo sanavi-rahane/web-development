@@ -1,0 +1,70 @@
+/* body{
+    background-image: url('lovepik-business-building-background-image_401697487.jpg');
+    background-size: cover;
+    background-attachment: scroll;
+    background-position: fixed;
+} */
+    .navbar{
+        border-bottom:2px solid gainsboro;
+        box-shadow: 10px grey;
+        background-color: gray;
+        
+    }
+    .navbar-brand img{
+        height: 100px; 
+        width: 200px; 
+        border-radius: 5px; 
+        float: left;
+
+    }
+    .nav-div{
+        border: 1px solid black;
+        height: 450px;
+        background-color: pink;
+        display: none;
+    }
+    .show:hover .nav-div{
+        background-color: red;
+        visibility: visible;
+    }
+    /* .about ,.contact:hover{
+        background-color: rgb(225, 71, 60);
+    } */
+    .nav-item .about{
+        margin-left: 15px;
+    }
+    .nav-item{
+        font-size: large;
+    }
+    .banner{
+        background-color: rgb(249, 244, 244); 
+        height: 500px; 
+        border-bottom: 1px solid gray; 
+        background-image: url('lovepik-business-building-background-image_401697487.jpg'); 
+        background-size: cover;
+
+    }
+    .box{
+        height: 50px;
+        width: 300px;
+        border: 1px solid rgb(225, 71, 60);
+        border-radius: 5px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 10px;
+    }
+    .box:hover{
+        background-color: gray;
+    }
+    p:hover{
+        transform: scale(1.2);
+    }
+     .card-body h5{
+       color: rgb(225, 71, 60); 
+    }
+
+   .line{
+    border: 2px solid red;
+    
+   } 
